@@ -1,0 +1,7 @@
+- Create a repository
+- Initialize the repository
+- node_modules, package.json, package-lock.json difference
+- difference between ~ and ^
+- What are dependencies?
+- What is the use of "-g" while npm install
+- Install nodemon and update scripts inside package.json
